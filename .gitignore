@@ -1,3 +1,30 @@
+# Ignore Python virtual environments
+venv/
+.venv/
+
+# Ignore environment variables
+.env
+src/.env
+
+# Ignore test & demo notebooks
+Test/
+*.ipynb
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ignore compiled files
+*.so
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
