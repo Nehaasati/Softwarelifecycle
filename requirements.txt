@@ -7,5 +7,5 @@ langgraph
 langgraph-checkpoint
 
 python-dotenv
-
+Ipython
 langgraph-cli[inmem]
